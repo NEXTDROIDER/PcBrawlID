@@ -1,10 +1,8 @@
-﻿{
-    "name":  "pcbrawl-v20",
-    "version":  "1.0.0",
-    "scripts":  {
-                    "start:auth":  "node auth-server.js"
-                },
-    "dependencies":  {
-                         "pg":  "^8.16.3"
-                     }
+{
+  "name": "nextid-auth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NextID universal account and session API",
+  "scripts": { "start": "node auth-server.js", "start:auth": "node auth-server.js" },
+  "dependencies": { "pg": "^8.16.3" }
 }
