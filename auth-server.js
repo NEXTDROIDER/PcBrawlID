@@ -156,7 +156,7 @@ async function handle(req, res) {
 
     return send(res, 200, {
       ok: true,
-      service: "PcBrawl ID"
+      service: "NextID"
     });
   }
 
@@ -407,7 +407,7 @@ async function start() {
   );
 
   server.listen(PORT, HOST, () => {
-    console.log(`PcBrawl ID listening on ${HOST}:${PORT}`);
+    console.log(`NextID listening on ${HOST}:${PORT}`);
   });
 }
 
