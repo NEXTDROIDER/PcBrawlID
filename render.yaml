@@ -4,7 +4,7 @@
     runtime: node
     plan: free
     buildCommand: npm install
-    startCommand: npm run start:auth
+    startCommand: npm start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
